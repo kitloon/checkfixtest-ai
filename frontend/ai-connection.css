@@ -1,0 +1,44 @@
+[data-ai-profile] input[data-ai-fixed-url]:disabled {
+  background: var(--qa-canvas);
+  color: var(--qa-muted);
+  -webkit-text-fill-color: var(--qa-muted);
+  opacity: 1;
+  cursor: default;
+}
+.ai-key-control { position: relative; min-width: 0; }
+[data-ai-profile] .ai-key-control input, [data-report-secret] .ai-key-control input { width: 100%; padding-right: 46px; }
+.ai-key-control button {
+  position: absolute; right: 4px; top: 50%; transform: translateY(-50%);
+  display: grid; place-items: center; width: 34px; height: 32px; min-height: 32px;
+  padding: 0; border: 0; border-radius: 5px; color: var(--muted); background: transparent;
+}
+.ai-key-control button:hover { background: var(--qa-hover); }
+.ai-key-control button:disabled { opacity: .45; cursor: default; }
+.ai-key-control [aria-pressed="false"] .ai-eye-slash, [data-key-status]:empty { display: none; }
+.ai-engine-options { min-width: 0; padding: 0; margin: 0; border: 0; }
+.ai-engine-options legend { margin-bottom: 9px; color: var(--qa-ink); font-weight: 700; }
+.ai-engine-choices { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,175px),1fr)); gap: 9px; }
+.ai-engine-choices label {
+  display: grid;
+  grid-template-columns: auto minmax(0,1fr) auto;
+  align-items: center;
+  gap: 8px;
+  min-height: 64px;
+  padding: 9px 12px;
+  border: 1px solid var(--qa-line);
+  border-radius: 9px;
+  cursor: pointer;
+  transition: background-color 160ms, border-color 160ms;
+}
+.ai-engine-choices label:hover { background: var(--qa-hover); }
+.ai-engine-choices label:has(:checked) { border-color: var(--qa-focus-line); background: var(--qa-accent-soft); }
+.ai-engine-choices input { margin: 0; accent-color: var(--qa-action); }
+.ai-engine-choices strong, .ai-engine-choices small { display: block; }
+.ai-engine-choices small { color: var(--qa-muted); font-size: 12px; }
+.ai-engine-active { align-self: start; padding: 2px 5px; border-radius: 5px; background: var(--qa-fixed-bg); white-space: nowrap; }
+.ai-engine-choices .ai-engine-active { color: var(--qa-fixed-ink); }
+.mcp-connection-list { margin: 0; padding: 0; list-style: none; }
+.mcp-connection-list:empty { display: none; }
+.mcp-connection-list li { border-top: 1px solid var(--qa-line); padding-block: 8px; }
+.mcp-connection-list li div { min-width: 0; overflow-wrap: anywhere; }
+@media (max-width: 560px) { .ai-engine-choices { grid-template-columns: 1fr; } }

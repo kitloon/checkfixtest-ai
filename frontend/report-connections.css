@@ -1,0 +1,21 @@
+.trello-board-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 42px;
+  gap: 8px;
+}
+
+.trello-board-row button {
+  display: grid;
+  place-items: center;
+  padding: 0;
+  color: var(--muted);
+}
+
+.trello-credentials {
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
+
+.trello-credentials h3 { font-size: 15px; }
+
+.connection-sections > form { gap: inherit; }

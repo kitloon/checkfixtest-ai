@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CheckFixTest AI</title>
+<link rel="stylesheet" href="/theme.css?v=checkfixtest-brand">
+<link rel="stylesheet" href="/style.css?v=ai-stage-activity">
+<link rel="stylesheet" href="/ai-connection.css?v=tool-connections">
+<link rel="stylesheet" href="/report-connections.css">
+</head>
+<body>
+<header id="header"><a href="/" class="brand"><span class="brand-mark" aria-hidden="true"></span><span>CheckFixTest <span class="brand-ai">AI</span></span></a></header>
+<div id="connection" role="status" hidden></div>
+<main id="app"><p>Loading your workspace…</p></main>
+<dialog id="modal" aria-labelledby="modal-title">
+  <div class="modal-heading">
+    <h2 id="modal-title" tabindex="-1" autofocus></h2>
+    <button type="button" id="modal-close" aria-label="Close" title="Close">×</button>
+  </div>
+  <div id="modal-body"></div>
+</dialog>
+<aside id="toast" role="status" aria-live="polite"></aside>
+<script type="module" src="/app.js?v=ai-stage-activity"></script>
+</body>
+</html>

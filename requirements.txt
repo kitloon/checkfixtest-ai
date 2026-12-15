@@ -1,0 +1,8 @@
+fastapi==0.128.8
+uvicorn==0.39.0
+python-multipart==0.0.20
+httpx==0.28.1
+pillow==11.3.0
+pytest==8.4.2
+playwright==1.58.0
+cryptography==50.0.2

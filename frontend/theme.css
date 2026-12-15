@@ -1,0 +1,48 @@
+:root {
+  color-scheme: light;
+  --qa-canvas: #eff5fb;
+  --qa-rail: #deebf6;
+  --qa-surface: #fcfdff;
+  --qa-ink: #243749;
+  --qa-muted: #526a7f;
+  --qa-line: #c7d8e7;
+  --qa-line-subtle: #dfeaf3;
+  --qa-title: #38698e;
+  --qa-action: #426f96;
+  --qa-action-hover: #365f84;
+  --qa-focus: var(--qa-action);
+  --qa-focus-line: #789dbb;
+  --qa-accent-soft: #e0edf8;
+  --qa-hover: #e9f2fa;
+  --qa-new-ink: #315a7d;
+  --qa-new-bg: #e9f3fc;
+  --qa-confirmed-ink: #23583e;
+  --qa-confirmed-bg: #ccebd9;
+  --qa-fixing-ink: #73521f;
+  --qa-fixing-bg: #faedcf;
+  --qa-testing-ink: #634688;
+  --qa-testing-bg: #eee7f8;
+  --qa-fixed-ink: #145a4e;
+  --qa-fixed-bg: #dff3ec;
+  --qa-danger: #8c362d;
+  --qa-danger-soft: #fff6f5;
+}
+
+.brand-mark {
+  flex: none;
+  width: 36px;
+  height: 32px;
+  border-radius: 8px;
+  background: #090e19 url("/checkfixtest-ai-logo.webp") no-repeat -11px center / 155px auto;
+}
+.brand-ai {
+  display: inline-block;
+  padding: 1px 4px;
+  border-radius: 4px;
+  background: #eee8ff;
+  color: #52349e;
+  font-size: .72em;
+  font-weight: 760;
+  letter-spacing: 0;
+  line-height: 1.35;
+}

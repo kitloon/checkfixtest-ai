@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects · CheckFixTest AI</title>
+  <link rel="stylesheet" href="/theme.css?v=checkfixtest-brand">
+  <link rel="stylesheet" href="/projects-preview.css?v=checkfixtest-brand">
+  <link rel="stylesheet" href="/project-editor.css?v=guided-setup">
+  <link rel="stylesheet" href="/ai-connection.css?v=tool-connections">
+  <link rel="stylesheet" href="/report-connections.css?v=ice-blue">
+<script type="module" src="/projects-preview.js?v=checkfixtest-brand"></script>
+</head>
+<body>
+  <header class="bar">
+    <div class="bar-inner">
+      <a class="brand" href="#projects" aria-label="CheckFixTest AI projects"><span class="brand-mark" aria-hidden="true"></span><span>CheckFixTest <span class="brand-ai">AI</span></span></a>
+      <span class="separator" aria-hidden="true">/</span><a href="#projects" class="header-link">Projects</a>
+      <span id="current"></span>
+      <div id="account"></div>
+    </div>
+  </header>
+  <main id="main"><p class="empty" role="status">Loading projects…</p></main>
+  <div id="project-menu" class="action-menu" popover="manual" aria-label="Project actions"></div>
+  <dialog id="remove-dialog" aria-labelledby="remove-title">
+    <form id="remove-form">
+      <h2 id="remove-title">Remove project?</h2>
+      <p id="remove-description"></p>
+      <p id="remove-error" class="error" role="alert" hidden></p>
+      <div class="actions">
+        <button id="cancel-remove" type="button" autofocus>Cancel</button>
+        <button class="danger" type="submit">Remove project</button>
+      </div>
+    </form>
+  </dialog>
+  <div id="notice" role="status"></div>
+</body>
+</html>
